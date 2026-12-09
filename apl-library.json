@@ -1,20 +1,20 @@
 {
-  "name": "sdkfeishu",
-  "package": "SDKFeishu",
-  "version": "1.0.0",
-  "title": "مكتبة sdkfeishu — مكتبة SDKFeishu للغة APL للغة APL",
-  "description": "مكتبة SDKFeishu للغة APL. كلمات عربية للغة APL تلف حزمة SDKFeishu.",
-  "entry": "sdkfeishu_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "SDKFeishu"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sdkfeishu"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sdkfeishu"
+ "name": "sdkfeishu",
+ "package": "SDKFeishu",
+ "version": "1.0.0",
+ "title": "مكتبة sdkfeishu للغة APL",
+ "description": "مكتبة SDKFeishu للغة APL. كلمات عربية للغة APL تلف حزمة SDKFeishu.",
+ "entry": "sdkfeishu_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "SDKFeishu"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sdkfeishu"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sdkfeishu"
 }
